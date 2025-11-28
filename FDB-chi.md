@@ -77,9 +77,7 @@ $$
 
 質量 \(m_\chi\) に対するコンプトン波長は
 
-$$
-\lambda_C = \frac{\hbar}{m_\chi c}
-$$
+$$\lambda_C = \frac{\hbar}{m_\chi c}$$
 
 なので、たとえば：
 
@@ -145,10 +143,7 @@ $$
 χ の数密度を \(n_\chi\)、対消滅断面積を \(\langle\sigma v\rangle\) とすると  
 対消滅による 1 粒子あたりのタイムスケールは
 
-$$
-\tau_\text{ann}
-\sim \frac{1}{n_\chi\langle\sigma v\rangle}
-$$
+$$\tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle}$$
 
 銀河中心付近のオーダーを入れると：
 
@@ -161,9 +156,7 @@ $$
 
 すると、
 
-$$
-\tau_\text{ann} \sim 10^{26}\ \mathrm{s}
-$$
+$$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
 
 - 宇宙の年齢：\(\sim 4\times10^{17}\ \mathrm{s}\)
 - χ の対消滅タイムスケール：\(\sim 10^{26}\ \mathrm{s}\)
@@ -191,10 +184,7 @@ $$
 一方、FDB heavy mode のエネルギー密度が  
 \(\rho_\chi \sim 10^{-3}\ \mathrm{J/m^3}\) 程度あるとすると、
 
-$$
-\frac{j_\gamma}{\rho_\chi}
-\sim 10^{-26}\ \mathrm{s^{-1}}
-$$
+$$\frac{j_\gamma}{\rho_\chi} \sim 10^{-26}\ \mathrm{s^{-1}}$$
 
 となり、
 
@@ -355,9 +345,7 @@ $$
 
 3. **現在（z~0）**  
    - 
-   $$
-\frac{dn_\chi}{dt} \approx 0
-$$
+   $$\frac{dn_\chi}{dt} \approx 0$$
    の準定常状態  
    - 回転曲線や γ 線ハローが大きく時間変化していないことと整合的。
 
