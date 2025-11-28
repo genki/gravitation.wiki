@@ -13,7 +13,7 @@ $$
 \mathcal{L}_\text{free} = \tfrac12 (\partial_\mu\chi)(\partial^\mu\chi) - \tfrac12 m_\chi^2 \chi^2 ,
 $$
 
-$m_\chi \sim 50\\text{--}500\\,\\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV 帯に対応）。
+$m_\chi \sim 50\text{--}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV 帯に対応）。
 
 コンプトン長： $\\lambda_C = \\hbar/(m_\chi c)$。
 - $m_\chi=100\\,\\mathrm{GeV} \\Rightarrow \\lambda_C \\approx 2\\times10^{-18}\\,\\mathrm{m}$
@@ -30,7 +30,7 @@ $$
 のように、ULE‑EM 強度とプラズマ密度勾配に比例して χ–反χ ペアが対生成。殻のポテンシャルと銀河重力で局所的に閉じ込められる。
 
 ## 安定性・対消滅
-- 数密度 $ n_\chi $、有効断面積 $ \langle\sigma v\rangle \sim 10^{-26\text{–}25}\,\mathrm{cm^3/s} $ をとると
+- 数密度 $n_\chi$、有効断面積 $\langle\sigma v\rangle \sim 10^{-26\text{--}25}\,\mathrm{cm^3/s}$ をとると
 
   $$
   \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\\,\\mathrm{s}
