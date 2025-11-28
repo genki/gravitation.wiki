@@ -58,9 +58,15 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
 
 $$\mathcal{L}_\text{free}
     = \frac{1}{2}(\partial_\mu \chi)(\partial^\mu \chi)
-      - \frac{1}{2}m_\chi^2 \chi^2$$- ここでの$m_\chi$は
+      - \frac{1}{2}m_\chi^2 \chi^2$$
+
+- ここでの$m_\chi$は
   - ガンマ線スペクトル（10〜100 GeV 帯）に合わせて
-  - 典型的には$$m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}$$程度の WIMP スケールを想定。
+  - 典型的には
+
+$$m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}$$
+
+程度の WIMP スケールを想定。
 
 これは「場の内部モードの固有エネルギー」であって、  
 宇宙論的な暗黒物質質量密度 Ω とは直接は結び付きません。
@@ -69,7 +75,11 @@ $$\mathcal{L}_\text{free}
 
 ### 2.2 「大きさ」（コンプトン波長）
 
-質量$m_\chi$に対するコンプトン波長は$$\lambda_C = \frac{\hbar}{m_\chi c}$$なので、たとえば：
+質量$m_\chi$に対するコンプトン波長は
+
+$$\lambda_C = \frac{\hbar}{m_\chi c}$$
+
+なので、たとえば：
 
 -$m_\chi = 100\,\mathrm{GeV}$→$\lambda_C \sim 2\times10^{-18}\,\mathrm{m}$-$m_\chi = 500\,\mathrm{GeV}$→$\lambda_C \sim 4\times10^{-19}\,\mathrm{m}$銀河スケール（kpc〜pc）から見れば完全に点状で、
 
@@ -92,9 +102,13 @@ $$\mathcal{L}_\text{free}
 
 などが重なった **エバネッセント層の殻** の内部で生成される、という想定です。
 
-模式的には、χ の生成源$Q_\chi$は$$Q_\chi(\mathbf{r}) \propto
+模式的には、χ の生成源$Q_\chi$は
+
+$$Q_\chi(\mathbf{r}) \propto
   \big|\vec{E}_\text{ULE}(\mathbf{r})\big|^2\,
-  \big|\nabla n_e(\mathbf{r})\big|^2$$のように、
+  \big|\nabla n_e(\mathbf{r})\big|^2$$
+
+のように、
 
 - ULE‑EMW の強さ
 - プラズマ密度勾配
@@ -122,13 +136,17 @@ $$\mathcal{L}_\text{free}
 ### 4.1 なぜ「事実上安定」なのか
 
 χ の数密度を$n_\chi$、対消滅断面積を $\langle\sigma v\rangle$とすると  
-対消滅による 1 粒子あたりのタイムスケールは$$\tau_\text{ann}
-\sim \frac{1}{n_\chi\langle\sigma v\rangle}$$銀河中心付近のオーダーを入れると：
+対消滅による 1 粒子あたりのタイムスケールは
+
+$$\tau_\text{ann}
+\sim \frac{1}{n_\chi\langle\sigma v\rangle}$$
+
+銀河中心付近のオーダーを入れると：
 
 -$m_\chi \sim 100\text{〜}500\,\mathrm{GeV}$- 質量密度$\rho_\chi$を 数十 GeV/cm³、数密度$n_\chi \sim 0.1\,\mathrm{cm^{-3}}$程度と仮置き。
-- ガンマ線強度からみた有効断面積$$\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}$$すると、$$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
+- ガンマ線強度からみた有効断面積
 
-
+$$\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}$$すると、$$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
 
 - 宇宙の年齢：$\sim 4\times10^{17}\ \mathrm{s}$
 - χ の対消滅タイムスケール：$\sim 10^{26}\ \mathrm{s}$→ **宇宙年齢の 10⁸〜10⁹ 倍長い**  
@@ -144,10 +162,18 @@ $$\mathcal{L}_\text{free}
 
 銀河中心の 20 GeV 帯のガンマ線放射強度は
 
-- 中心近傍で$$J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}$$程度のオーダーと見積もられます。
+- 中心近傍で
 
-一方、FDB heavy mode のエネルギー密度が$\rho_\chi \sim 10^{-3}\ \mathrm{J/m^3}$程度あるとすると、$$\frac{j_\gamma}{\rho_\chi}
-\sim 10^{-26}\ \mathrm{s^{-1}}$$となり、
+$$J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}$$
+
+程度のオーダーと見積もられます。
+
+一方、FDB heavy mode のエネルギー密度が$\rho_\chi \sim 10^{-3}\ \mathrm{J/m^3}$程度あるとすると、
+
+$$\frac{j_\gamma}{\rho_\chi}
+\sim 10^{-26}\ \mathrm{s^{-1}}$$
+
+となり、
 
 > **FDB 側のエネルギーの 10⁻⁸〜10⁻⁹ 分程度が  
 > 宇宙年齢スケールでガンマ線になってリークしている**
@@ -203,11 +229,15 @@ FDB に自然な仮定として：
 
 FDB heavy mode χ を採用すると、
 
-- χχ 対消滅$$\chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma$$- あるいは有効演算子$$\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}$$- などを経由して **10〜100 GeV γ** を生成できます。
+- χχ 対消滅
+
+$$\chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma$$- あるいは有効演算子$$\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}$$- などを経由して **10〜100 GeV γ** を生成できます。
 
 空間分布は、$$I_\gamma(l,b)
 \propto
-\int \rho_\chi^2(r(l,b,s))\,ds$$という DM 風の J‑factor 形（ρ²）を持つので、
+\int \rho_\chi^2(r(l,b,s))\,ds$$
+
+という DM 風の J‑factor 形（ρ²）を持つので、
 
 - 銀河中心を中心とするほぼ球対称なハロー
 - |b|, |l|≲10〜20° くらいで強い
@@ -269,10 +299,14 @@ FDB heavy mode χ にとっては問題になりません。
 
 ## 8. 時間発展と準定常性
 
-χ の数密度進化は概ね$$\frac{dn_\chi}{dt}
+χ の数密度進化は概ね
+
+$$\frac{dn_\chi}{dt}
 = Q_\text{prod}
 - \langle\sigma v\rangle n_\chi^2
-- \Gamma_\text{leak} n_\chi$$のように書けます（漏れ：殻外でのモード溶解など）。
+- \Gamma_\text{leak} n_\chi$$
+
+のように書けます（漏れ：殻外でのモード溶解など）。
 
 銀河形成史と合わせると：
 
@@ -285,8 +319,9 @@ FDB heavy mode χ にとっては問題になりません。
    - 生成と消失が徐々に釣り合う。
 
 3. **現在（z~0）**  
-   -$$\frac{dn_\chi}{dt} \approx 0$$
+   -
 
+$$\frac{dn_\chi}{dt} \approx 0$$
 
    の準定常状態  
    - 回転曲線や γ 線ハローが大きく時間変化していないことと整合的。
