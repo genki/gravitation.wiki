@@ -81,7 +81,7 @@ $$\lambda_C = \frac{\hbar}{m_\chi c}$$
 
 なので、たとえば：
 
--$m_\chi = 100\,\mathrm{GeV}$→$\lambda_C \sim 2\times10^{-18}\,\mathrm{m}$-$m_\chi = 500\,\mathrm{GeV}$→$\lambda_C \sim 4\times10^{-19}\,\mathrm{m}$銀河スケール（kpc〜pc）から見れば完全に点状で、
+$-m_\chi = 100\,\mathrm{GeV}$→$\lambda_C \sim 2\times10^{-18}\,\mathrm{m}$$-m_\chi = 500\,\mathrm{GeV}$→$\lambda_C \sim 4\times10^{-19}\,\mathrm{m}$銀河スケール（kpc〜pc）から見れば完全に点状で、
 
 > **天体物理のスケールでは「点粒子」として扱ってよい**
 
@@ -143,7 +143,7 @@ $$\tau_\text{ann}
 
 銀河中心付近のオーダーを入れると：
 
--$m_\chi \sim 100\text{〜}500\,\mathrm{GeV}$- 質量密度$\rho_\chi$を 数十 GeV/cm³、数密度$n_\chi \sim 0.1\,\mathrm{cm^{-3}}$程度と仮置き。
+$-m_\chi \sim 100\text{〜}500\,\mathrm{GeV}$- 質量密度$\rho_\chi$を 数十 GeV/cm³、数密度$n_\chi \sim 0.1\,\mathrm{cm^{-3}}$程度と仮置き。
 - ガンマ線強度からみた有効断面積
 
 $$\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}$$すると、$$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
