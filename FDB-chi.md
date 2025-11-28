@@ -78,14 +78,14 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
 質量 \(m_\chi\) に対するコンプトン波長は
 
 
-\( \lambda_C = \frac{\hbar}{m_\chi c}\)
+\\(\lambda_C = \frac{\hbar}{m_\chi c}\)
 
 
 
 なので、たとえば：
 
-- \(m_\chi = 100\,\mathrm{GeV}\) → \(\lambda_C \sim 2\times10^{-18}\,\mathrm{m}\)
-- \(m_\chi = 500\,\mathrm{GeV}\) → \(\lambda_C \sim 4\times10^{-19}\,\mathrm{m}\)
+- \(m_\chi = 100\,\mathrm{GeV}\) → \\(\lambda_C \sim 2\times10^{-18}\,\mathrm{m}\)
+- \(m_\chi = 500\,\mathrm{GeV}\) → \\(\lambda_C \sim 4\times10^{-19}\,\mathrm{m}\)
 
 銀河スケール（kpc〜pc）から見れば完全に点状で、
 
@@ -195,7 +195,7 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
 \(\rho_\chi \sim 10^{-3}\ \mathrm{J/m^3}\) 程度あるとすると、
 
 
-\( \frac{j_\gamma}{\rho_\chi} \sim 10^{-26}\ \mathrm{s^{-1}}\)
+\\(\frac{j_\gamma}{\rho_\chi} \sim 10^{-26}\ \mathrm{s^{-1}}\)
 
 
 
@@ -262,7 +262,7 @@ FDB heavy mode χ を採用すると、
 
 - あるいは有効演算子  
   
-\( \frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}\)
+\\(\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}\)
 
 
 - などを経由して **10〜100 GeV γ** を生成できます。
@@ -339,7 +339,7 @@ FDB heavy mode χ にとっては問題になりません。
 χ の数密度進化は概ね
 
 
-\( \frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi\)
+\\(\frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi\)
 
 
 
@@ -358,7 +358,7 @@ FDB heavy mode χ にとっては問題になりません。
 3. **現在（z~0）**  
    - 
    
-\( \frac{dn_\chi}{dt} \approx 0\)
+\\(\frac{dn_\chi}{dt} \approx 0\)
 
 
    の準定常状態  
