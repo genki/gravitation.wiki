@@ -12,6 +12,9 @@
 - **英語版論文 (main.pdf)** — 最新リリース: [download](https://github.com/genki/gravitation/releases/latest/download/main.pdf)
 - **日本語解説書 (main.ja.pdf)** — 最新リリース: [download](https://github.com/genki/gravitation/releases/latest/download/main.ja.pdf)
 
+## 関連ページ
+- [FDB heavy mode χ 準粒子](FDB-chi) — ULE‑EM 内部の heavy モード（準粒子）解説。ガンマ線や殻内分布の話をまとめています。
+
 ## すぐ再現したい人向けメモ
 1. `git clone https://github.com/genki/gravitation` の後、`make refresh` で英語/日本語 PDF を再生成（Pandoc + XeLaTeX が必要）。
 2. H1 比テスト: `src/analysis/h1_ratio_test.py` （データは `data/strong_lensing/`）。
