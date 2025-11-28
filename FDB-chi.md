@@ -135,7 +135,7 @@ $$Q_\chi(\mathbf{r}) \propto \big|\vec{E}_\text{ULE}(\mathbf{r})\big|^2\,\big|\n
 
 ### 4.1 なぜ「事実上安定」なのか
 
-χ の数密度を $n_\chi$、対消滅断面積を $\langle\sigmav\rangle$ とすると  
+χ の数密度を $n_\chi$、対消滅断面積を $\langle\sigma v\rangle$ とすると  
 対消滅による 1 粒子あたりのタイムスケールは
 
 $$\tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle}$$
