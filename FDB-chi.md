@@ -56,9 +56,11 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
 - 自由項  
   
 
-$$ \mathcal{L}_\text{free}
+```math
+\mathcal{L}_\text{free}
     = \frac{1}{2}(\partial_\mu \chi)(\partial^\mu \chi)
-      - \frac{1}{2}m_\chi^2 \chi^2 $$
+      - \frac{1}{2}m_\chi^2 \chi^2
+```
 
 
 
@@ -67,7 +69,9 @@ $$ \mathcal{L}_\text{free}
   - 典型的には  
     
 
-$$ m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV} $$
+```math
+m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}
+```
 
 
     程度の WIMP スケールを想定。
@@ -83,7 +87,9 @@ $$ m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV} $$
 
 
 
-$$ \lambda_C = \frac{\hbar}{m_\chi c} $$
+```math
+\lambda_C = \frac{\hbar}{m_\chi c}
+```
 
 
 
@@ -117,9 +123,11 @@ $$ \lambda_C = \frac{\hbar}{m_\chi c} $$
 
 
 
-$$ Q_\chi(\mathbf{r}) \propto
+```math
+Q_\chi(\mathbf{r}) \propto
   \big|\vec{E}_\text{ULE}(\mathbf{r})\big|^2\,
-  \big|\nabla n_e(\mathbf{r})\big|^2 $$
+  \big|\nabla n_e(\mathbf{r})\big|^2
+```
 
 
 
@@ -155,8 +163,10 @@ $$ Q_\chi(\mathbf{r}) \propto
 
 
 
-$$ \tau_\text{ann}
-\sim \frac{1}{n_\chi\langle\sigma v\rangle} $$
+```math
+\tau_\text{ann}
+\sim \frac{1}{n_\chi\langle\sigma v\rangle}
+```
 
 
 
@@ -167,7 +177,9 @@ $$ \tau_\text{ann}
 - ガンマ線強度からみた有効断面積  
   
 
-$$ \langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s} $$
+```math
+\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}
+```
 
 
 
@@ -175,7 +187,9 @@ $$ \langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s} $$
 
 
 
-$$ \tau_\text{ann} \sim 10^{26}\ \mathrm{s} $$
+```math
+\tau_\text{ann} \sim 10^{26}\ \mathrm{s}
+```
 
 
 
@@ -198,7 +212,9 @@ $$ \tau_\text{ann} \sim 10^{26}\ \mathrm{s} $$
 - 中心近傍で  
   
 
-$$ J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr} $$
+```math
+J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}
+```
 
 
 
@@ -209,8 +225,10 @@ $$ J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr} $$
 
 
 
-$$ \frac{j_\gamma}{\rho_\chi}
-\sim 10^{-26}\ \mathrm{s^{-1}} $$
+```math
+\frac{j_\gamma}{\rho_\chi}
+\sim 10^{-26}\ \mathrm{s^{-1}}
+```
 
 
 
@@ -273,13 +291,17 @@ FDB heavy mode χ を採用すると、
 - χχ 対消滅  
   
 
-$$ \chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma $$
+```math
+\chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma
+```
 
 
 - あるいは有効演算子  
   
 
-$$ \frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu} $$
+```math
+\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}
+```
 
 
 - などを経由して **10〜100 GeV γ** を生成できます。
@@ -288,9 +310,11 @@ $$ \frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu} $$
 
 
 
-$$ I_\gamma(l,b)
+```math
+I_\gamma(l,b)
 \propto
-\int \rho_\chi^2(r(l,b,s))\,ds $$
+\int \rho_\chi^2(r(l,b,s))\,ds
+```
 
 
 
@@ -360,10 +384,12 @@ FDB heavy mode χ にとっては問題になりません。
 
 
 
-$$ \frac{dn_\chi}{dt}
+```math
+\frac{dn_\chi}{dt}
 = Q_\text{prod}
 - \langle\sigma v\rangle n_\chi^2
-- \Gamma_\text{leak} n_\chi $$
+- \Gamma_\text{leak} n_\chi
+```
 
 
 
@@ -383,7 +409,9 @@ $$ \frac{dn_\chi}{dt}
    - 
    
 
-$$ \frac{dn_\chi}{dt} \approx 0 $$
+```math
+\frac{dn_\chi}{dt} \approx 0
+```
 
 
    の準定常状態  
