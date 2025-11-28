@@ -62,7 +62,7 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
       - \frac{1}{2}m_\chi^2 \chi^2
 ```
 
-- ここでの $m_\chi$ は
+- ここでの $ m_\chi $ は
   - ガンマ線スペクトル（10〜100 GeV 帯）に合わせて
   - 典型的には  
     
@@ -80,7 +80,7 @@ m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}
 
 ### 2.2 「大きさ」（コンプトン波長）
 
-質量 $m_\chi$ に対するコンプトン波長は
+質量 $ m_\chi $ に対するコンプトン波長は
 
 ```math
 \lambda_C = \frac{\hbar}{m_\chi c}
@@ -88,8 +88,8 @@ m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}
 
 なので、たとえば：
 
-- $m_\chi = 100\,\mathrm{GeV}$ → $\lambda_C \sim 2\times10^{-18}\,\mathrm{m}$
-- $m_\chi = 500\,\mathrm{GeV}$ → $\lambda_C \sim 4\times10^{-19}\,\mathrm{m}$
+- $ m_\chi = 100\,\mathrm{GeV} $ → $ \lambda_C \sim 2\times10^{-18}\,\mathrm{m} $
+- $ m_\chi = 500\,\mathrm{GeV} $ → $ \lambda_C \sim 4\times10^{-19}\,\mathrm{m} $
 
 銀河スケール（kpc〜pc）から見れば完全に点状で、
 
@@ -106,13 +106,13 @@ m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}
 χ は「どこでも湧く」わけではなく、
 
 - 銀河円盤・バルジの周辺  
-- プラズマ密度 $n_e$ の勾配が大きい領域  
+- プラズマ密度 $ n_e $ の勾配が大きい領域  
 - 電磁波のカットオフ層・反射層  
 - そこに立つ **エバネッセント場**
 
 などが重なった **エバネッセント層の殻** の内部で生成される、という想定です。
 
-模式的には、χ の生成源 $Q_\chi$ は
+模式的には、χ の生成源 $ Q_\chi $ は
 
 ```math
 Q_\chi(\mathbf{r}) \propto
@@ -147,7 +147,7 @@ Q_\chi(\mathbf{r}) \propto
 
 ### 4.1 なぜ「事実上安定」なのか
 
-χ の数密度を $n_\chi$、対消滅断面積を $\langle\sigma v\rangle$ とすると  
+χ の数密度を $ n_\chi $ 、対消滅断面積を $ \langle\sigma v\rangle $ とすると  
 対消滅による 1 粒子あたりのタイムスケールは
 
 ```math
@@ -157,8 +157,8 @@ Q_\chi(\mathbf{r}) \propto
 
 銀河中心付近のオーダーを入れると：
 
-- $m_\chi \sim 100\text{〜}500\,\mathrm{GeV}$
-- 質量密度 $\rho_\chi$ を 数十 GeV/cm³、数密度 $n_\chi \sim 0.1\,\mathrm{cm^{-3}}$ 程度と仮置き。
+- $ m_\chi \sim 100\text{〜}500\,\mathrm{GeV} $
+- 質量密度 $ \rho_\chi $ を 数十 GeV/cm³、数密度 $ n_\chi \sim 0.1\,\mathrm{cm^{-3}} $ 程度と仮置き。
 - ガンマ線強度からみた有効断面積  
   
 
@@ -172,8 +172,8 @@ Q_\chi(\mathbf{r}) \propto
 \tau_\text{ann} \sim 10^{26}\ \mathrm{s}
 ```
 
-- 宇宙の年齢：$\sim 4\times10^{17}\ \mathrm{s}$
-- χ の対消滅タイムスケール：$\sim 10^{26}\ \mathrm{s}$
+- 宇宙の年齢： $ \sim 4\times10^{17}\ \mathrm{s} $
+- χ の対消滅タイムスケール： $ \sim 10^{26}\ \mathrm{s} $
 
 → **宇宙年齢の 10⁸〜10⁹ 倍長い**  
 
@@ -197,8 +197,7 @@ J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}
 
 程度のオーダーと見積もられます。
 
-一方、FDB heavy mode のエネルギー密度が  
-$\rho_\chi \sim 10^{-3}\ \mathrm{J/m^3}$ 程度あるとすると、
+一方、FDB heavy mode のエネルギー密度が $ \rho_\chi \sim 10^{-3}\ \mathrm{J/m^3} $ 程度あるとすると、
 
 ```math
 \frac{j_\gamma}{\rho_\chi}
@@ -228,7 +227,7 @@ FDB に自然な仮定として：
 
 - 殻の内側  
   - χ は固有モードとして定義される  
-  - 数密度 $n_\chi$ が意味を持つ  
+  - 数密度 $ n_\chi $ が意味を持つ  
 - 殻の外側  
   - その固有モードは存在せず、χ は **元の超低周波 EM モードに再変換**  
   - 「DM 粒子が銀河系外へ飛び出す」イメージではなく  
@@ -300,7 +299,7 @@ I_\gamma(l,b)
 - ガスやプラズマが極端に少ない
 - 構造が単純（バーやスパイラルもない）
 
-→ エバネッセント場＋プラズマ勾配による χ 生成源 $Q_\chi$ が  
+→ エバネッセント場＋プラズマ勾配による χ 生成源 $ Q_\chi $ が  
 **元々非常に小さい** と期待されます。
 
 結果として：
@@ -362,10 +361,10 @@ FDB heavy mode χ にとっては問題になりません。
 
 1. **銀河形成初期（z≳2）**  
    - ディスク・バルジ形成 → 殻と勾配が立ち上がる  
-   - χ の生成 $Q_\text{prod}$ が増え、nχ が成長。
+   - χ の生成 $ Q_\text{prod} $ が増え、nχ が成長。
 
 2. **中間期**  
-   - χ が増えると $\langle\sigma v\rangle n_\chi^2$ や漏れが効き始める  
+   - χ が増えると $ \langle\sigma v\rangle n_\chi^2 $ や漏れが効き始める  
    - 生成と消失が徐々に釣り合う。
 
 3. **現在（z~0）**  
