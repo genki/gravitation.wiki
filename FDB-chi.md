@@ -56,16 +56,20 @@ FDBの有効理論では、χ はたとえば **実スカラー場** として�
 - 自由項  
   
 
-$$\mathcal{L}_\text{free}
+```math
+\mathcal{L}_\text{free}
     = \frac{1}{2}(\partial_\mu \chi)(\partial^\mu \chi)
-      - \frac{1}{2}m_\chi^2 \chi^2$$
+      - \frac{1}{2}m_\chi^2 \chi^2
+```
 
 - ここでの $m_\chi$ は
   - ガンマ線スペクトル（10〜100 GeV 帯）に合わせて
   - 典型的には  
     
 
-$$m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}$$
+```math
+m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}
+```
 
     程度の WIMP スケールを想定。
 
@@ -78,7 +82,9 @@ $$m_\chi \sim 50 \text{〜} 500\ \mathrm{GeV}$$
 
 質量 $m_\chi$ に対するコンプトン波長は
 
-$$\lambda_C = \frac{\hbar}{m_\chi c}$$
+```math
+\lambda_C = \frac{\hbar}{m_\chi c}
+```
 
 なので、たとえば：
 
@@ -108,9 +114,11 @@ $$\lambda_C = \frac{\hbar}{m_\chi c}$$
 
 模式的には、χ の生成源 $Q_\chi$ は
 
-$$Q_\chi(\mathbf{r}) \propto
+```math
+Q_\chi(\mathbf{r}) \propto
   \big|\vec{E}_\text{ULE}(\mathbf{r})\big|^2\,
-  \big|\nabla n_e(\mathbf{r})\big|^2$$
+  \big|\nabla n_e(\mathbf{r})\big|^2
+```
 
 のように、
 
@@ -142,8 +150,10 @@ $$Q_\chi(\mathbf{r}) \propto
 χ の数密度を $n_\chi$、対消滅断面積を $\langle\sigmav\rangle$ とすると  
 対消滅による 1 粒子あたりのタイムスケールは
 
-$$\tau_\text{ann}
-\sim \frac{1}{n_\chi\langle\sigma v\rangle}$$
+```math
+\tau_\text{ann}
+\sim \frac{1}{n_\chi\langle\sigma v\rangle}
+```
 
 銀河中心付近のオーダーを入れると：
 
@@ -152,11 +162,15 @@ $$\tau_\text{ann}
 - ガンマ線強度からみた有効断面積  
   
 
-$$\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}$$
+```math
+\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}
+```
 
 すると、
 
-$$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
+```math
+\tau_\text{ann} \sim 10^{26}\ \mathrm{s}
+```
 
 - 宇宙の年齢：$\sim4\times10^{17}\\mathrm{s}$
 - χ の対消滅タイムスケール：$\sim10^{26}\\mathrm{s}$
@@ -177,15 +191,19 @@ $$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
 - 中心近傍で  
   
 
-$$J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}$$
+```math
+J_\gamma \sim 10^{-11} \sim 10^{-10}\ \mathrm{W/m^2/sr}
+```
 
 程度のオーダーと見積もられます。
 
 一方、FDB heavy mode のエネルギー密度が  
 $\rho_\chi\sim10^{-3}\\mathrm{J/m^3}$ 程度あるとすると、
 
-$$\frac{j_\gamma}{\rho_\chi}
-\sim 10^{-26}\ \mathrm{s^{-1}}$$
+```math
+\frac{j_\gamma}{\rho_\chi}
+\sim 10^{-26}\ \mathrm{s^{-1}}
+```
 
 となり、
 
@@ -246,20 +264,26 @@ FDB heavy mode χ を採用すると、
 - χχ 対消滅  
   
 
-$$\chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma$$
+```math
+\chi\chi \to \text{SM 粒子} \to \pi^0 \to \gamma\gamma
+```
 
 - あるいは有効演算子  
   
 
-$$\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}$$
+```math
+\frac{\alpha_\text{eff}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu}
+```
 
 - などを経由して **10〜100 GeV γ** を生成できます。
 
 空間分布は、
 
-$$I_\gamma(l,b)
+```math
+I_\gamma(l,b)
 \propto
-\int \rho_\chi^2(r(l,b,s))\,ds$$
+\int \rho_\chi^2(r(l,b,s))\,ds
+```
 
 という DM 風の J‑factor 形（ρ²）を持つので、
 
@@ -325,10 +349,12 @@ FDB heavy mode χ にとっては問題になりません。
 
 χ の数密度進化は概ね
 
-$$\frac{dn_\chi}{dt}
+```math
+\frac{dn_\chi}{dt}
 = Q_\text{prod}
 - \langle\sigma v\rangle n_\chi^2
-- \Gamma_\text{leak} n_\chi$$
+- \Gamma_\text{leak} n_\chi
+```
 
 のように書けます（漏れ：殻外でのモード溶解など）。
 
@@ -346,7 +372,9 @@ $$\frac{dn_\chi}{dt}
    - 
    
 
-$$\frac{dn_\chi}{dt} \approx 0$$
+```math
+\frac{dn_\chi}{dt} \approx 0
+```
 
    の準定常状態  
    - 回転曲線や γ 線ハローが大きく時間変化していないことと整合的。
