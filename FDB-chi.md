@@ -37,7 +37,9 @@ Q_\chi(\mathbf r) \propto |\vec E_\text{ULE}(\mathbf r)|^2\,|\nabla n_e(\mathbf 
 - χ heavy mode: 殻内で生成された準粒子の対消滅 → \(\rho^2\) 依存の球対称ハロー。MSP 成分との混在もあり得る。
 
 ## 時間発展（概略）
-生成・消失・漏れをまとめると、
+生成・消失・漏れをまとめると、\( \frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi \)
+
+銀河形成後はおおむね \( dn_\chi/dt \approx 0 \) の準定常状態にあるとみなせる。
 \(
 \( \frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi \)
 \)
