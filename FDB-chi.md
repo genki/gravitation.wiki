@@ -11,7 +11,6 @@
 
 $$
 \mathcal{L}_\text{free} = \tfrac12 (\partial_\mu\chi)(\partial^\mu\chi) - \tfrac12 m_\chi^2 \chi^2 ,
-
 $$
 
 
@@ -27,7 +26,6 @@ $m_\chi \sim 50\text{–}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 Ge
 
 $$
 Q_\chi(\mathbf r) \propto |\vec E_\text{ULE}(\mathbf r)|^2\,|\nabla n_e(\mathbf r)|^2
-
 $$
 
 
@@ -38,7 +36,6 @@ $$
 
 $$
   \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\,\mathrm{s}
-
 $$
 
 
@@ -51,13 +48,12 @@ $$
 
 ## MSP 説との比較
 - MSP: バルジ内多数のパルサー → 点源の重ね合わせ。球対称ハロー成分は説明しにくい。
-- χ heavy mode: 殻内で生成された準粒子の対消滅 → $\\rho^2$ 依存の球対称ハロー。MSP 成分との混在もあり得る。
+- χ heavy mode: 殻内で生成された準粒子の対消滅 → $\rho^2$ 依存の球対称ハロー。MSP 成分との混在もあり得る。
 
 ## 時間発展（概略）
 
 $$
 \frac{dn_\chi}{dt}=Q_\text{prod}-\langle\sigma v\rangle n_\chi^2-\Gamma_\text{leak} n_\chi
-
 $$
 
 
