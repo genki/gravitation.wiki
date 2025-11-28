@@ -39,7 +39,7 @@ Q_\chi(\mathbf r) \propto |\vec E_\text{ULE}(\mathbf r)|^2\,|\nabla n_e(\mathbf 
 ## 時間発展（概略）
 生成・消失・漏れをまとめると、
 \(
-\frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi
+\( \frac{dn_\chi}{dt} = Q_\text{prod} - \langle\sigma v\rangle n_\chi^2 - \Gamma_\text{leak} n_\chi \)
 \)
 銀河形成後はおおむね \(dn_\chi/dt \approx 0\) の準定常状態にあるとみなせる。
 
