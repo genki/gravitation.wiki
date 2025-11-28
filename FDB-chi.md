@@ -33,7 +33,7 @@ $$
 - 数密度 $n_\chi$、有効断面積 $\langle\sigma v\rangle \sim 10^{-26\text{--}25}\,\mathrm{cm^3/s}$ をとると
 
   $$
-  \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\\,\\mathrm{s}
+\tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\\,\\mathrm{s}
   $$
 
   宇宙年齢 $\\sim 4\\times10^{17}\\,\\mathrm{s}$ の 10⁸–10⁹ 倍で、実質安定。
