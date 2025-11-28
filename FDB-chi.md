@@ -153,8 +153,8 @@ $$\langle\sigma v\rangle \sim 10^{-26\text{〜}25}\ \mathrm{cm^3/s}$$
 
 $$\tau_\text{ann} \sim 10^{26}\ \mathrm{s}$$
 
-- 宇宙の年齢：$\approx 4\times10^{17}\,\mathrm{s}$
-- χ の対消滅タイムスケール：$\approx 10^{26}\,\mathrm{s}$
+- 宇宙の年齢：約 4×10^{17} s
+- χ の対消滅タイムスケール：約 10^{26} s
 
 → **宇宙年齢の 10⁸〜10⁹ 倍長い**  
 
