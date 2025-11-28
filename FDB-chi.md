@@ -11,7 +11,9 @@
 
 $$
 \mathcal{L}_\text{free} = \tfrac12 (\partial_\mu\chi)(\partial^\mu\chi) - \tfrac12 m_\chi^2 \chi^2 ,
+
 $$
+
 
 $m_\chi \sim 50\text{–}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV 帯に対応）。
 
@@ -25,16 +27,20 @@ $m_\chi \sim 50\text{–}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 Ge
 
 $$
 Q_\chi(\mathbf r) \propto |\vec E_\text{ULE}(\mathbf r)|^2\,|\nabla n_e(\mathbf r)|^2
+
 $$
+
 
 のように、ULE‑EM 強度とプラズマ密度勾配に比例して χ–反χ ペアが対生成。殻のポテンシャルと銀河重力で局所的に閉じ込められる。
 
 ## 安定性・対消滅
 - 数密度 $ n_\chi $、有効断面積 $ \langle\sigma v\rangle \sim 10^{-26\text{–}25}\,\mathrm{cm^3/s} $ をとると
 
-  $$
+$$
   \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\,\mathrm{s}
-  $$
+
+$$
+
 
   宇宙年齢 $ \sim 4\times10^{17}\,\mathrm{s} $ の 10⁸–10⁹ 倍で、実質安定。
 - ガンマ線へのリーク率は $j_\gamma/\rho_\chi\sim10^{-26}\,\mathrm{s^{-1}}$ 程度で、FDB エネルギー密度から見て自然なオーダー。
@@ -48,9 +54,13 @@ $$
 - χ heavy mode: 殻内で生成された準粒子の対消滅 → ρ² 依存の球対称ハロー。MSP 成分との混在もあり得る。
 
 ## 時間発展（概略）
+
 $$
 \frac{dn_\chi}{dt}=Q_\text{prod}-\langle\sigma v\rangle n_\chi^2-\Gamma_\text{leak} n_\chi
+
 $$
+
+
 銀河形成後は「生成 ≈ 消失＋漏れ」が釣り合った準定常状態にあるとみなせる。
 
 ## まとめ
