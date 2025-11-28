@@ -1,6 +1,6 @@
 # FDB heavy mode χ 準粒子
 
-**概要** — FDB（Future Determination Bias）における heavy mode χ は、超低エネルギー電磁場 (ULE‑EMW) セクターの **重い固有振動モード（準粒子）** です。質量は WIMP スケール（\(50\text{–}500\,\mathrm{GeV}\) 程度）、電荷・色荷は 0 で標準模型とはごく弱く結合し、銀河のエバネッセント層の殻の内部に局所的に存在します。宇宙全体に均一に広がる DM とは異なり、殻の外では元の超低周波 EM モードに溶けて識別されません。
+**概要** — FDB（Future Determination Bias）における heavy mode χ は、超低エネルギー電磁場 (ULE‑EMW) セクターの **重い固有振動モード（準粒子）** です。質量は WIMP スケール（$50\text{–}500\,\mathrm{GeV}$ 程度）、電荷・色荷は 0 で標準模型とはごく弱く結合し、銀河のエバネッセント層の殻の内部に局所的に存在します。宇宙全体に均一に広がる DM とは異なり、殻の外では元の超低周波 EM モードに溶けて識別されません。
 
 ## 位置づけ
 - ULE‑EMW の内部自由度として現れる **quasi‑particle**。重力そのものの主役ではなく、FDB 本体（情報流＋波導構造）に付随する励起モード。
@@ -8,11 +8,9 @@
 
 ## 有効場とパラメータ
 重いスカラー場として書ける最小形：
-
 $$
 \mathcal{L}_\text{free} = \tfrac12 (\partial_\mu\chi)(\partial^\mu\chi) - \tfrac12 m_\chi^2 \chi^2 ,
 $$
-
 $m_\chi\sim 50\text{–}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV 帯に対応）。
 
 コンプトン長：$\lambda_C = \hbar/(m_\chi c)$。
@@ -22,11 +20,9 @@ $m_\chi\sim 50\text{–}500\,\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV
 
 ## 生成（モード変換）
 エバネッセント層の殻で、
-
 $$
 Q_\chi(\mathbf r) \propto |\vec E_\text{ULE}(\mathbf r)|^2\,|\nabla n_e(\mathbf r)|^2
 $$
-
 のように、ULE‑EM 強度とプラズマ密度勾配に比例して χ–反χ ペアが対生成。殻のポテンシャルと銀河重力で局所的に閉じ込められる。
 
 ## 安定性・対消滅
