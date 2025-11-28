@@ -13,11 +13,11 @@ $$
 \mathcal{L}_\text{free} = \tfrac12 (\partial_\mu\chi)(\partial^\mu\chi) - \tfrac12 m_\chi^2 \chi^2 ,
 $$
 
-$ m_\chi \sim 50\\text{--}500\\,\\mathrm{GeV} $ を想定（ガンマ線 10–100 GeV 帯に対応）。
+$m_\chi \sim 50\\text{--}500\\,\\mathrm{GeV}$ を想定（ガンマ線 10–100 GeV 帯に対応）。
 
-コンプトン長： $ \lambda_C = \hbar/(m_\chi c) $。
-- $ m_\chi=100\\,\\mathrm{GeV} \\Rightarrow \\lambda_C \\approx 2\\times10^{-18}\\,\\mathrm{m} $
-- $ m_\chi=500\\,\\mathrm{GeV} \\Rightarrow \\lambda_C \\approx 4\\times10^{-19}\\,\\mathrm{m} $
+コンプトン長： $\\lambda_C = \\hbar/(m_\chi c)$。
+- $m_\chi=100\\,\\mathrm{GeV} \\Rightarrow \\lambda_C \\approx 2\\times10^{-18}\\,\\mathrm{m}$
+- $m_\chi=500\\,\\mathrm{GeV} \\Rightarrow \\lambda_C \\approx 4\\times10^{-19}\\,\\mathrm{m}$
 天体物理スケールでは点粒子近似で十分。
 
 ## 生成（モード変換）
@@ -33,14 +33,14 @@ $$
 - 数密度 $ n_\chi $、有効断面積 $ \langle\sigma v\rangle \sim 10^{-26\text{–}25}\,\mathrm{cm^3/s} $ をとると
 
   $$
-  \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\,\,\mathrm{s}
+  \tau_\text{ann} \sim \frac{1}{n_\chi\langle\sigma v\rangle} \sim 10^{26}\\,\\mathrm{s}
   $$
 
-  宇宙年齢 $ \sim 4\times10^{17}\,\,\mathrm{s} $ の 10⁸–10⁹ 倍で、実質安定。
+  宇宙年齢 $\\sim 4\\times10^{17}\\,\\mathrm{s}$ の 10⁸–10⁹ 倍で、実質安定。
 - ガンマ線へのリーク率は $j_\gamma/\rho_\chi\sim10^{-26}\,\mathrm{s^{-1}}$ 程度で、FDB エネルギー密度から見て自然なオーダー。
 
 ## ガンマ線観測との関係
-- $ \chi\chi \to \text{SM} \to \pi^0 \to \gamma\gamma $ などで **10–100 GeV** 帯の γ を生成可能。J-factor 形 ($\propto\int\rho_\chi^2 ds$) の球対称ハローを与え、GC excess 風の分布を再現できる。
+- $\chi\chi \to \text{SM} \to \pi^0 \to \gamma\gamma$ などで **10–100 GeV** 帯の γ を生成可能。J-factor 形 ($\propto\int\rho_\chi^2 ds$) の球対称ハローを与え、GC excess 風の分布を再現できる。
 - 矮小銀河では殻・プラズマ勾配が弱いため $Q_\chi$ が小さく、γ が非検出でも自然。
 
 ## MSP 説との比較
