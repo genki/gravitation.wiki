@@ -13,12 +13,12 @@ Typical mass scale:
 
 $$ m_\chi\sim50\text{–}500\ \mathrm{GeV} $$
 
-Compton wavelength: $\lambda_C=\hbar/(m_\chi c)$ → $10^{-18}$–$10^{-19}$ m (point‑like astrophysically).
+Compton wavelength: $\lambda_C=\hbar/(m_\chi c)$ → $10^{-18}$ – $10^{-19}$ m (point‑like astrophysically).
 
 ## 3. Production (mode conversion)
 Generated only inside the shell where ULE‑EM and plasma gradients overlap:
 
-$$ Q_\chi(\mathbf{r}) \propto |\vec{E}_{\text{ULE}}|^2\,|\nabla n_e|^2 $$
+$$ Q_\chi(\mathbf{r}) \propto |\vec{E}_{\text{ULE}}|^2 |\nabla n_e|^2 $$
 Produced as χ/anti‑χ pairs; outside the shell they dissolve back to ULW‑EM modes.
 
 ## 4. Stability / annihilation
@@ -56,7 +56,7 @@ $$ \frac{\alpha_{\text{eff}}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu} $$
 
 Intensity:
 
-$$ I_\gamma(l,b)\propto \int \rho_\chi^2(r(l,b,s))\,ds $$
+$$ I_\gamma(l,b)\propto \int \rho_\chi^2(r(l,b,s))\, ds $$
 → GC‑centered, roughly spherical; dwarfs are naturally faint (weak $Q_\chi$).
 
 ## 8. Time evolution (schematic)
