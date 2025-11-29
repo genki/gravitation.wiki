@@ -26,7 +26,7 @@ $$ \mathcal{L}_{\text{free}} = \tfrac12(\partial_\mu \chi)(\partial^\mu \chi) - 
 
 Mass scale (set by 10–100 GeV γ spectrum):
 
-$$ m_\chi \sim 50\text{–}500\ \mathrm{GeV} $$
+$$ m_\chi \sim 50\text{-}500\ \mathrm{GeV} $$
 
 Compton wavelength:
 
@@ -61,7 +61,7 @@ Universe age $\sim4\times10^{17}\ \mathrm{s}$ → **cosmologically stable** (8�
 
 ## 5. Gamma‑ray budget
 Central GC 10–100 GeV flux:
-$$ J_\gamma \sim 10^{-11}\text{–}10^{-10}\ \mathrm{W/m^2/sr} $$
+$$ J_\gamma \sim 10^{-11}\text{-}10^{-10}\ \mathrm{W/m^2/sr} $$
 Energy leak fraction:
 $$ \frac{j_\gamma}{\rho_\chi}\sim10^{-26}\ \mathrm{s^{-1}} $$
 Only a tiny fraction of χ energy needs to annihilate to match observed γ.
