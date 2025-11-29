@@ -15,6 +15,7 @@
 ## 関連ページ
 - [FDB heavy mode χ 準粒子](FDB-chi) — ULE‑EM 内部の heavy モード（準粒子）解説。ガンマ線や殻内分布の話をまとめています。
 - [Informing Tensor](Informing-Tensor) — ULW-EM 前波が担うスピン2テンソル場 \(I_{\mu\nu}\) の定義と GR との対応。
+- **English versions:** [FDB heavy mode χ (EN)](FDB-chi-EN), [Informing Tensor (EN)](Informing-Tensor-EN)
 
 ## すぐ再現したい人向けメモ
 1. `git clone https://github.com/genki/gravitation` の後、`make refresh` で英語/日本語 PDF を再生成（Pandoc + XeLaTeX が必要）。
