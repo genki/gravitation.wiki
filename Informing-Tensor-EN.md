@@ -27,7 +27,7 @@ $$ G_{\text{front}}(x,x') = \frac{1}{2\pi}\,\theta(t-t')\,\delta\big((x-x')^2\bi
 
 ### 3.2 TT projection and informing tensor
 With transverse–traceless projector $P_{\text{TT}}$:
-$$ I_{\mu\nu}(x)=\kappa\,(P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta}\int d^4x'\,G_{\text{front}}(x,x')\,T^{\text{(mat)}}_{\alpha\beta}(x') $$
+$$ I_{\mu\nu}(x) = \kappa (P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta} \int d^4x' \, G_{\text{front}}(x,x') \, T^{\text{(mat)}}_{\alpha\beta}(x') $$
 - $\kappa$: coupling → effective $G_{\text{eff}}$
 - $P_{\text{TT}}$: keeps spin‑2, trace‑free part
 
@@ -35,16 +35,16 @@ $$ I_{\mu\nu}(x)=\kappa\,(P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta}\int d^4x'\,G_{
 
 ## 4. Dynamics and GR correspondence
 ### 4.1 Vacuum
-$$ \Box I_{\mu\nu}\simeq0,\quad \partial^\mu I_{\mu\nu}=0,\quad I^\mu{}_\mu=0 $$
+$$ \Box I_{\mu\nu} \simeq 0,\quad \partial^\mu I_{\mu\nu} = 0,\quad I^\mu{}_\mu = 0 $$
 Same form as GR linearized wave equation.
 
 ### 4.2 Far zone / quadrupole
 With $G_{\text{front}}\sim\frac{1}{4\pi}\frac{\delta(t'-(t-r/c))}{r}$:
-$$ I_{\mu\nu}\simeq \frac{\kappa}{4\pi r}(P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta}\int d^3x'\,T^{\text{(mat)}}_{\alpha\beta}\!\left(t-\frac{r}{c},\mathbf{x}'\right) $$
+$$ I_{\mu\nu} \simeq \frac{\kappa}{4\pi r} (P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta} \int d^3x' \, T^{\text{(mat)}}_{\alpha\beta}\left(t-\frac{r}{c},\mathbf{x}'\right) $$
 Mass quadrupole:
 $$ Q_{ij}=\int d^3x'\,\rho\left(x'_i x'_j-\tfrac13\delta_{ij}\lvert\mathbf{x}'\rvert^2\right) $$
 Far‑field TT part:
-$$ I_{ij}^{\text{TT}}\simeq \frac{2G_{\text{eff}}}{c^4 r}\,\frac{d^2 Q_{ij}^{\text{TT}}}{dt^2}\bigg|_{t-r/c} $$
+$$ I_{ij}^{\text{TT}} \simeq \frac{2 G_{\text{eff}}}{c^4 r} \frac{d^2 Q_{ij}^{\text{TT}}}{dt^2}\bigg|_{t-r/c} $$
 Radiated power:
 $$ P=-\frac{G_{\text{eff}}}{5c^5}\Big\langle\dddot{Q}_{ij}\dddot{Q}_{ij}\Big\rangle $$
 → identical to GR quadrupole formula; binary pulsar decay is reproduced.
