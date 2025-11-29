@@ -7,11 +7,7 @@
   ULE‑EM の光円錐上に載った因果的前縁。グリーン関数 $G_{\rm front}$ で表し、informing tensor の核になる。
 
 - **Informing tensor $I_{\mu\nu}$**  
-  ULE‑EM 前波を TT 射影で束ねたスピン2テンソル。定義  
-$$
-I_{\mu\nu}(x)=\kappa (P_{\rm TT})_{\mu\nu}{}^{\alpha\beta} \int d^4x'\, G_{\rm front}(x,x')\, T^{\rm (mat)}_{\alpha\beta}(x')
-$$
-  真空では GR の $h_{\mu\nu}^{\rm TT}$ と同型（速度 $c$、スピン2偏極）。
+  ULE‑EM 前波を TT 射影で束ねたスピン2テンソル。定義: $I_{\mu\nu}(x)=\kappa (P_{\rm TT})_{\mu\nu}{}^{\alpha\beta} \int d^4x'\, G_{\rm front}(x,x')\, T^{\rm (mat)}_{\alpha\beta}(x')$。真空では GR の $h_{\mu\nu}^{\rm TT}$ と同型（速度 $c$、スピン2偏極）。
 
 - **Monitoring rate $\Gamma(x)$**  
   情報の連続測位レート [s$^{-1}$]。勾配が加速度を与える: $\mathbf a=-\alpha_m\nabla\Gamma(x)$。
