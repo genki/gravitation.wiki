@@ -16,10 +16,14 @@ In FDB, gravity is rephrased as information carried only by the **causal wavefro
 ## 3. Definition
 ### 3.1 Source tensor and Green function
 Stress–energy $T^{\text{(mat)}}_{\alpha\beta}(x)$; Proca‑type ULW‑EM:
-$$ (\Box+\mu^2)A_\mu=J_\mu $$
-$$ A_\mu(x)=\int d^4x'\,G_{\text{ret}}(x,x')\,J_\mu(x') $$
-Hadamard split $G_{\text{ret}}=G_{\text{front}}+G_{\text{tail}}$. FDB keeps **front only**. In Minkowski, $\mu\to0$:
-$$ G_{\text{front}}(x,x')=\frac{1}{2\pi}\,\theta(t-t')\,\delta\!\big((x-x')^2\big) $$
+
+$$ (\Box+\mu^2) A_\mu = J_\mu $$
+
+$$ A_\mu(x) = \int d^4x'\, G_{\text{ret}}(x,x')\, J_\mu(x') $$
+
+Hadamard split $G_{\text{ret}} = G_{\text{front}} + G_{\text{tail}}$. FDB keeps **front only**. In Minkowski, $\mu\to0$:
+
+$$ G_{\text{front}}(x,x') = \frac{1}{2\pi}\,\theta(t-t')\,\delta\big((x-x')^2\big) $$
 
 ### 3.2 TT projection and informing tensor
 With transverse–traceless projector $P_{\text{TT}}$:
@@ -38,7 +42,7 @@ Same form as GR linearized wave equation.
 With $G_{\text{front}}\sim\frac{1}{4\pi}\frac{\delta(t'-(t-r/c))}{r}$:
 $$ I_{\mu\nu}\simeq \frac{\kappa}{4\pi r}(P_{\text{TT}})_{\mu\nu}{}^{\alpha\beta}\int d^3x'\,T^{\text{(mat)}}_{\alpha\beta}\!\left(t-\frac{r}{c},\mathbf{x}'\right) $$
 Mass quadrupole:
-$$ Q_{ij}=\int d^3x'\,\rho\left(x'_i x'_j-\tfrac13\delta_{ij}|\mathbf{x}'|^2\right) $$
+$$ Q_{ij}=\int d^3x'\,\rho\left(x'_i x'_j-\tfrac13\delta_{ij}\lvert\mathbf{x}'\rvert^2\right) $$
 Far‑field TT part:
 $$ I_{ij}^{\text{TT}}\simeq \frac{2G_{\text{eff}}}{c^4 r}\,\frac{d^2 Q_{ij}^{\text{TT}}}{dt^2}\bigg|_{t-r/c} $$
 Radiated power:
