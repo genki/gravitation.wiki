@@ -1,7 +1,7 @@
 # FDB Glossary / 用語集
 
 - **ULE‑EM (Ultra‑Low‑Energy EM)**  
-  超低エネルギーの Proca 電磁場。コンプトン長 \(\lambda_C\sim10^1\text{–}10^2\) kpc を想定し、宇宙網や銀河外縁で導波・反射される。
+  超低エネルギーの Proca 電磁場。コンプトン長 \(\lambda_C\sim10^{1}\text{--}10^{2}\,\mathrm{kpc}\) を想定し、宇宙網や銀河外縁で導波・反射される。
 
 - **Wavefront (前波)**  
   ULE‑EM の光円錐上に載った因果的前縁。グリーン関数 \(G_{\rm front}\) で表し、informing tensor の核になる。
