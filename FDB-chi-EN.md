@@ -96,6 +96,3 @@ Formation: rises as disks/bulges and gradients form; later, production ≈ annih
 - χ = heavy ULW‑EM eigenmode, WIMP‑scale, neutral, confined to the evanescent shell.  
 - Explains GC 10–100 GeV γ excess without requiring cosmic‑mean DM density; dwarfs naturally faint.  
 - Gravity in FDB comes from ULW‑EM field geometry; χ is not the primary gravitating mass.
-$$ \frac{j_\gamma}{\rho_\chi}\sim10^{-26}\ \mathrm{s^{-1}} $$
-
-Only a tiny fraction of χ energy needs to annihilate to match observed γ.
