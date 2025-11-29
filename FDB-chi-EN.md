@@ -53,6 +53,8 @@ $$ \tau_{\text{ann}}\sim \frac{1}{n_\chi\langle\sigma v\rangle} $$
 With $n_\chi\sim0.1\,\mathrm{cm^{-3}}$, $\langle\sigma v\rangle\sim10^{-26\text{–}25}\ \mathrm{cm^3/s}$:
 
 $$ \tau_{\text{ann}}\sim10^{26}\ \mathrm{s} $$
+
+Universe age $\sim4\times10^{17}\ \mathrm{s}$ → **cosmologically stable** (8–9 orders longer).
 Universe age $\sim4\times10^{17}\ \mathrm{s}$ → **cosmologically stable** (8–9 orders longer).
 
 ---
