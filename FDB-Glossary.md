@@ -8,9 +8,9 @@
 
 - **Informing tensor $I_{\mu\nu}$**  
   ULE‑EM 前波を TT 射影で束ねたスピン2テンソル。定義  
-  \[
+  $$
   I_{\mu\nu}(x)=\kappa(P_{\rm TT})_{\mu\nu}{}^{\alpha\beta}\int d^4x'\,G_{\rm front}(x,x')T^{\rm (mat)}_{\alpha\beta}(x')
-  \]
+  $$
   真空では GR の $h_{\mu\nu}^{\rm TT}$ と同型（速度 $c$、スピン2偏極）。
 
 - **Monitoring rate $\Gamma(x)$**  
@@ -26,7 +26,7 @@
   界面へのしみ出し距離 / 有効漏洩長。 $\lambda_{\rm eff}^{-1}=\lambda_C^{-1}+L_{\rm wg}^{-1}$。
 
 - **H1 ratio (strong lens)**  
-  $R\equiv \theta_E' c^2/$2\pi v_c^2$$, $\theta_E'=\theta_E D_s/D_{ls}$, $v_c=\sqrt{2}\sigma$. 分母は常に $2\pi v_c^2$（$\sigma$ 軸なら $4\pi\sigma^2$）。
+  $R\equiv \theta_E' c^2/(2\pi v_c^2)$, $\theta_E'=\theta_E D_s/D_{ls}$, $v_c=\sqrt{2}\sigma$. 分母は常に $2\pi v_c^2$（$\sigma$ 軸なら $4\pi\sigma^2$）。
 
 - **BTFR (slope‑1 form)**  
   $y=\log_{10}v_{\rm flat}^4$, $x=\log_{10}M_{\rm bar}$; 直線 $y=x+b$ で $b=\mathrm{median}(y-x)$。
