@@ -19,6 +19,7 @@ Compton wavelength: $\lambda_C=\hbar/(m_\chi c)$ → $10^{-18}$ – $10^{-19}$ m
 Generated only inside the shell where ULE‑EM and plasma gradients overlap:
 
 $$ Q_\chi(\mathbf{r}) \propto |\vec{E}_{\text{ULE}}|^2 |\nabla n_e|^2 $$
+
 Produced as χ/anti‑χ pairs; outside the shell they dissolve back to ULW‑EM modes.
 
 ## 4. Stability / annihilation
@@ -39,6 +40,7 @@ $$ J_\gamma \sim 10^{-11}\text{–}10^{-10}\ \mathrm{W/m^2/sr} $$
 Energy leak fraction:
 
 $$ \frac{j_\gamma}{\rho_\chi}\sim10^{-26}\ \mathrm{s^{-1}} $$
+
 → tiny fraction of FDB energy suffices.
 
 ## 6. Spatial role
@@ -57,10 +59,12 @@ $$ \frac{\alpha_{\text{eff}}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu} $$
 Intensity:
 
 $$ I_\gamma(l,b)\propto \int \rho_\chi^2(r(l,b,s))\, ds $$
+
 → GC‑centered, roughly spherical; dwarfs are naturally faint (weak $Q_\chi$).
 
 ## 8. Time evolution (schematic)
 $$ \frac{dn_\chi}{dt}=Q_{\text{prod}}-\langle\sigma v\rangle n_\chi^2-\Gamma_{\text{leak}} n_\chi $$
+
 Early growth, then production ≈ loss → quasi‑steady today.
 
 ## 9. Takeaways
