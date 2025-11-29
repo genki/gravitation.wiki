@@ -57,6 +57,7 @@ $$ I_{ij}^{\text{TT}} \simeq \frac{2 G_{\text{eff}}}{c^4 r} \frac{d^2 Q_{ij}^{\t
 Radiated power:
 
 $$ P=-\frac{G_{\text{eff}}}{5c^5}\Big\langle\dddot{Q}_{ij}\dddot{Q}_{ij}\Big\rangle $$
+
 → identical to GR quadrupole formula; binary pulsar decay is reproduced.
 
 ---
