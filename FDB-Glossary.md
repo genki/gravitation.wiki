@@ -9,7 +9,7 @@
 - **Informing tensor $I_{\mu\nu}$**  
   ULE‑EM 前波を TT 射影で束ねたスピン2テンソル。定義  
 $$
-I_{\mu\nu}(x)=\kappa(P_{\rm TT})_{\mu\nu}{}^{\alpha\beta}\int d^4x'\,G_{\rm front}(x,x')\,T^{\rm (mat)}_{\alpha\beta}(x')
+I_{\mu\nu}(x)=\kappa(P_{\rm TT})_{\mu\nu}{}^{\alpha\beta}\int d^4x'\;G_{\rm front}(x,x')\;T^{\rm (mat)}_{\alpha\beta}(x')
 $$
   真空では GR の $h_{\mu\nu}^{\rm TT}$ と同型（速度 $c$、スピン2偏極）。
 
