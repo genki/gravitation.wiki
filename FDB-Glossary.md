@@ -16,7 +16,7 @@ $$
   真空では GR の $h_{\mu\nu}^{\rm TT}$ と同型（速度 $c$、スピン2偏極）。
 
 - **Monitoring rate $\Gamma(x)$**  
-  情報の連続測位レート [$\mathrm{s}^{-1}$]。勾配が加速度を与える: $\mathbf a=-\alpha_m\nabla\Gamma(x)$。
+  情報の連続測位レート（単位 $\mathrm{s}^{-1}$）。勾配が加速度を与える: $\mathbf a=-\alpha_m\nabla\Gamma(x)$。
 
 - **Information potential $\Phi_{\rm FDB}$**  
   $\Gamma$ を畳み込んで得る有効ポテンシャル。外縁では $1/r$ 形となり、平坦回転・BTFR を与える。
@@ -34,6 +34,6 @@ $$
   $y=\log_{10}v_{\rm flat}^4$, $x=\log_{10}M_{\rm bar}$; 直線 $y=x+b$ で $b=\mathrm{median}(y-x)$。
 
 - **$\Delta\mathrm{AICc}$**  
-  $\mathrm{AICc}_{\rm FDB}-\mathrm{AICc}_{\rm NFW}$; 負が FDB 有利。外縁 $r\ge2.5R_d$ を主指標に採用。
+  $\mathrm{AICc}\_{\rm FDB}-\mathrm{AICc}\_{\rm NFW}$; 負が FDB 有利。外縁 $r\ge2.5R_d$ を主指標に採用。
 
 付録や詳細は論文 PDF（main.pdf / main.ja.pdf）を参照。
