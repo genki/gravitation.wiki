@@ -2,7 +2,12 @@
 
 この Wiki は FDB (Future Determination Bias) 理論の概要と、詳細ドキュメントへの入り口をまとめたものです。物理学部卒レベルで GR を知っている読者が、最初の数分で「何が新しく、どこで GR と一致/相違するのか」を掴めるように構成しています。
 
-## FDB とは（超概要）
+## What is FDB?（3行で）
+- **重力の再解釈**: 超低エネルギー電磁場（**ULE‑EM**）の前波（wavefront）が連続モニタリングを行い、その勾配が**情報ドリフト**として 1/r の有効力を生む。
+- **ゼロ自由度検証**: 強レンズ H1 比 \(R=\theta_E' c^2/(2\pi v_c^2)=1\) を回帰なしで即チェック。
+- **銀河スケールの統一**: 同じ規格化で平坦回転曲線と BTFR 傾き1を同時に説明。
+
+## FDB とは（もう少し詳しく）
 - **情報流ドリフト**として重力を再定義：超低エネルギー EM 背景 (ULE‑EM) の監視率勾配が有効ポテンシャルを与える。
 - **局所・強重力では GR と同型**：1/r² 幾何・測地線・重力赤方偏移・SIS レンズは一致。
 - **銀河外縁で 1/r 実効項**：銀河–ボイド界面の波導で 1/r ドリフトが立ち上がり、平坦回転曲線と BTFR を自然に再現。
@@ -12,10 +17,23 @@
 - **英語版論文 (main.pdf)** — 最新リリース: [download](https://github.com/genki/gravitation/releases/latest/download/main.pdf)
 - **日本語解説書 (main.ja.pdf)** — 最新リリース: [download](https://github.com/genki/gravitation/releases/latest/download/main.ja.pdf)
 
+## Key objects quick ref
+- **ULE‑EM**: 超低エネルギーの Proca 型電磁場。  
+- **informing tensor** \(I_{\mu\nu}\): ULE‑EM 前波を TT 射影で束ねたスピン2テンソル（GW セクターは GR と同型）。  
+- **monitoring rate** \(\Gamma(x)\): 位置の連続測位レート。勾配が加速度 \(\mathbf a\propto-\nabla\Gamma\) を与える。  
+- **情報ポテンシャル** \(\Phi_{\rm FDB}\): \(\Gamma\) を畳み込んだ有効ポテンシャル（外縁で 1/r 形）。  
+
+## 観測との接点（入口）
+- **H1（強レンズ比）**: \(R=\theta_E' c^2/(2\pi v_c^2)=1\) を中央値・散布で判定（パラメータ0）。  
+- **SPARC 回転曲線**: 外縁 \(r\ge2.5R_d\) の \(\Delta v^2=\mathrm{median}(v_{\rm obs}^2-v_{\rm bar}^2)\) が一定か。  
+- **BTFR**: 傾き1固定、切片 \(b=\mathrm{median}(y-x)\) で \(v^4\propto M_{\rm bar}\) を検証。  
+
 ## 関連ページ
 - [FDB heavy mode χ 準粒子](FDB-chi) — ULE‑EM 内部の heavy モード（準粒子）解説。ガンマ線や殻内分布の話をまとめています。
 - [Informing Tensor](Informing-Tensor) — ULE-EM 前波が担うスピン2テンソル場 \(I_{\mu\nu}\) の定義と GR との対応。
 - **English versions:** [FDB heavy mode χ (EN)](FDB-chi-EN), [Informing Tensor (EN)](Informing-Tensor-EN)
+- **用語集**: [FDB-Glossary](FDB-Glossary) — 用語と記号の簡易辞典。  
+- **数式ノート**: [FDB-Math-Notes](FDB-Math-Notes) — Proca 方程式・H1 定義など式の補足。  
 
 ## すぐ再現したい人向けメモ
 1. `git clone https://github.com/genki/gravitation` の後、`make refresh` で英語/日本語 PDF を再生成（Pandoc + XeLaTeX が必要）。
