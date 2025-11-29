@@ -28,7 +28,7 @@ $$
   界面へのしみ出し距離 / 有効漏洩長。 $\lambda_{\rm eff}^{-1}=\lambda_C^{-1}+L_{\rm wg}^{-1}$。
 
 - **H1 ratio (strong lens)**  
-  $R\equiv \theta_E' c^2/(2\pi v_c^2)$, $\theta_E'=\theta_E D_s/D_{ls}$, $v_c=\sqrt{2}\sigma$. 分母は常に $2\pi v_c^2$（$\\sigma$ 軸なら $4\pi\sigma^2$）。
+  $R\equiv \theta_E' c^2/(2\pi v_c^2)$, $\theta_E'=\theta_E D_s/D_{ls}$, $v_c=\sqrt{2}\sigma$. 分母は常に $2\pi v_c^2$（σ軸なら $4\pi\sigma^2$）。
 
 - **BTFR (slope‑1 form)**  
   $y=\log_{10}v_{\rm flat}^4$, $x=\log_{10}M_{\rm bar}$; 直線 $y=x+b$ で $b=\mathrm{median}(y-x)$。
