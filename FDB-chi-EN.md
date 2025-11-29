@@ -41,6 +41,7 @@ $m_\chi=500\,\mathrm{GeV}\Rightarrow \lambda_C\sim4\times10^{-19}\,\mathrm{m}$ �
 Produced only inside the shell where ULE‑EMW, plasma gradients, and evanescent field overlap:
 
 $$ Q_\chi(\mathbf{r}) \propto |\vec{E}_{\text{ULE}}(\mathbf{r})|^2\,|\nabla n_e(\mathbf{r})|^2 $$
+
 χ / anti‑χ pairs are generated from ULE‑EMW energy; outside the shell they re‑merge into ULW‑EM modes.
 
 ---
@@ -50,20 +51,23 @@ Annihilation timescale:
 
 $$ \tau_{\text{ann}}\sim \frac{1}{n_\chi\langle\sigma v\rangle} $$
 
-With $n_\chi\sim0.1\,\mathrm{cm^{-3}}$, $\langle\sigma v\rangle\sim10^{-26\text{–}25}\ \mathrm{cm^3/s}$:
+With $n_\chi\sim0.1\,\mathrm{cm^{-3}}$, $\langle\sigma v\rangle\sim10^{-26\text{-}25}\ \mathrm{cm^3/s}$:
 
 $$ \tau_{\text{ann}}\sim10^{26}\ \mathrm{s} $$
 
-Universe age $\sim4\times10^{17}\ \mathrm{s}$ → **cosmologically stable** (8–9 orders longer).
 Universe age $\sim4\times10^{17}\ \mathrm{s}$ → **cosmologically stable** (8–9 orders longer).
 
 ---
 
 ## 5. Gamma‑ray budget
 Central GC 10–100 GeV flux:
+
 $$ J_\gamma \sim 10^{-11}\text{-}10^{-10}\ \mathrm{W/m^2/sr} $$
+
 Energy leak fraction:
+
 $$ \frac{j_\gamma}{\rho_\chi}\sim10^{-26}\ \mathrm{s^{-1}} $$
+
 Only a tiny fraction of χ energy needs to annihilate to match observed γ.
 
 ---
@@ -77,10 +81,15 @@ Thus χ is accessory; the main gravitating “mass” is still the FDB field str
 
 ## 7. Gamma‑ray morphology
 Annihilation channels:
+
 $$ \chi\chi \to \text{SM} \to \pi^0 \to \gamma\gamma $$
+
 or
+
 $$ \frac{\alpha_{\text{eff}}}{4\Lambda}\,\chi F_{\mu\nu}F^{\mu\nu} $$
+
 Intensity:
+
 $$ I_\gamma(l,b) \propto \int \rho_\chi^2(r(l,b,s))\, ds $$
 
 → GC‑centered, quasi‑spherical; dwarfs are faint because $Q_\chi$ is intrinsically small there.
