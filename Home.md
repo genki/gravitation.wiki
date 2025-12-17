@@ -31,6 +31,7 @@
 ## 関連ページ
 - [FDB heavy mode χ 準粒子](FDB-chi) — ULE‑EM 内部の heavy モード（準粒子）解説。ガンマ線や殻内分布の話をまとめています。
 - [Informing Tensor](Informing-Tensor) — ULE-EM 前波が担うスピン2テンソル場 $I_{\mu\nu}$ の定義と GR との対応。
+- [計算場宇宙論（Computing Field）](Computing-Field) — ULE‑EM（情報ソリトン）と advanced Hopfion（物質ソリトン）で「時間=H-index」「質量=ドレッシング」「重力=情報流勾配」をまとめたノート。
 - **English versions:** [FDB heavy mode χ (EN)](FDB-chi-EN), [Informing Tensor (EN)](Informing-Tensor-EN)
 - **用語集**: [FDB-Glossary](FDB-Glossary) — 用語と記号の簡易辞典。  
 - **数式ノート**: [FDB-Math-Notes](FDB-Math-Notes) — Proca 方程式・H1 定義など式の補足。  
