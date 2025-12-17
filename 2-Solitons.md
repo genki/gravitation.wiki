@@ -17,15 +17,16 @@
 
 縮小宇宙を共形平坦として
 
-```text
-ds^2 = a(η)^2 ( -c^2 dη^2 + d x^2 ),   a(η) ↓ 0  (η→∞)
-```
+$$
+ds^2=a(\eta)^2\left(-c^2\,d\eta^2+d\mathbf{x}^2\right),\qquad
+a(\eta)\downarrow 0\ (\eta\to\infty).
+$$
 
-と書く。ここで `(c/s)` は `a(η)` の具体形（縮小率）に吸収してよい。
+と書く。ここで $(c/s)$ は $a(\eta)$ の具体形（縮小率）に吸収してよい。
 
 4次元 Maxwell 方程式は（真空・4次元で）共形変換と相性が良く、共形平坦時空では共形座標 `(η, x)` を用いて「Minkowski 上の Maxwell と同型に扱える」という立て付けが取れる。これが「空間も時間も同じ比率で縮むと Maxwell が連続的に維持される」という主張の数学的な背骨になる。
 
-この結果、以後は共形時間 `η` を「Maxwell が素直に書ける時間」として用い、
+この結果、以後は共形時間 $\eta$ を「Maxwell が素直に書ける時間」として用い、
 
 - 伝播速度（因果構造）は `η` 上で常に `c`
 - “null 的距離”も `η` で素直に表現できる
@@ -36,11 +37,11 @@ ds^2 = a(η)^2 ( -c^2 dη^2 + d x^2 ),   a(η) ↓ 0  (η→∞)
 
 ## 1. 何を「収束」と呼ぶか：中心近傍の局所収束
 
-物質ソリトン中心（収束点）を `x=0` とし、任意の固定半径 `ρ>0` に対して
+物質ソリトン中心（収束点）を $x=0$ とし、任意の固定半径 $\rho>0$ に対して
 
-```text
-K_ρ := { x ∈ R^3 | |x| ≤ ρ }
-```
+$$
+K_\rho := \{\mathbf{x}\in\mathbb{R}^3 \mid |\mathbf{x}|\le \rho\}.
+$$
 
 上で 2ソリトン場 `F^(2)` が 1ソリトン場 `F^(1)_(h+1)` に近づくことを、**局所収束**として定義する。
 
@@ -51,11 +52,17 @@ K_ρ := { x ∈ R^3 | |x| ≤ ρ }
 
 ここでは後者（差場の局所エネルギーが 0）を主に用いる：
 
-```text
-δF(η,x) := F^(2)(η,x) - F^(1)_(h+1)(η,x)
+$$
+\delta F(\eta,\mathbf{x})
+:=F^{(2)}(\eta,\mathbf{x})-F^{(1)}_{h+1}(\eta,\mathbf{x}).
+$$
 
-E_ρ(η) := ∫_{|x|≤ρ} ( |δE(η,x)|^2 + |δB(η,x)|^2 ) d^3x → 0  (η→∞)
-```
+$$
+E_\rho(\eta)
+:=\int_{|\mathbf{x}|\le\rho}
+\left(|\delta\mathbf{E}(\eta,\mathbf{x})|^2+|\delta\mathbf{B}(\eta,\mathbf{x})|^2\right)\,d^3x
+\to 0\quad(\eta\to\infty).
+$$
 
 ---
 
@@ -65,9 +72,9 @@ E_ρ(η) := ∫_{|x|≤ρ} ( |δE(η,x)|^2 + |δB(η,x)|^2 ) d^3x → 0  (η→�
 
 物質ソリトン（advanced Hopfion）を、共形座標での Maxwell 解として
 
-```text
-F^(1)_h(η,x),   F^(1)_(h+1)(η,x)
-```
+$$
+F^{(1)}_{h}(\eta,\mathbf{x}),\qquad F^{(1)}_{h+1}(\eta,\mathbf{x})
+$$
 
 で表す。`H` は linking 数（整数）としての内部ラベル。
 
@@ -75,21 +82,22 @@ F^(1)_h(η,x),   F^(1)_(h+1)(η,x)
 
 情報ソリトン（retarded Hopfion）を
 
-```text
-F_info(η,x)
-```
+$$
+F_{\mathrm{info}}(\eta,\mathbf{x})
+$$
 
 とし、初期時刻 `η=η0` において「中心から null 的距離」にある（`η=η*` で中心近傍へ到達する）ように配置する：
 
-```text
-|x_info(η0)| = c (η* - η0)
-```
+$$
+|\mathbf{x}_{\mathrm{info}}(\eta_0)|=c(\eta_*-\eta_0).
+$$
 
 2ソリトン場を形式的に
 
-```text
-F^(2)(η,x) = F^(1)_h(η,x) + F_info(η,x) + (interaction correction)
-```
+$$
+F^{(2)}(\eta,\mathbf{x})
+=F^{(1)}_h(\eta,\mathbf{x})+F_{\mathrm{info}}(\eta,\mathbf{x})+(\text{interaction correction}).
+$$
 
 と書く。
 
@@ -107,21 +115,22 @@ FDB 拡張の更新則（共鳴）では、
 
 更新が終わった後の時刻を `η1 > η*` とし、中心近傍の小球
 
-```text
-B_R := { |x| ≤ R }
-```
+$$
+B_R:=\{\mathbf{x}\in\mathbb{R}^3\mid |\mathbf{x}|\le R\}.
+$$
 
 の外では相互作用項が消える（＝核更新は局所）と仮定する。すると差場
 
-```text
-δF(η,x) := F^(2)(η,x) - F^(1)_(h+1)(η,x)
-```
+$$
+\delta F(\eta,\mathbf{x})
+:=F^{(2)}(\eta,\mathbf{x})-F^{(1)}_{h+1}(\eta,\mathbf{x})
+$$
 
 は `η ≥ η1` で（少なくとも `|x| ≥ R` の領域で）ソースのない Maxwell を満たす：
 
-```text
-d δF = 0,   d *δF = 0     (η≥η1, |x|≥R)
-```
+$$
+d\,\delta F=0,\qquad d\,{*}\delta F=0\qquad(\eta\ge\eta_1,\ |\mathbf{x}|\ge R).
+$$
 
 従って「2ソリトンが 1ソリトンへ収束する」は同値に
 
@@ -144,15 +153,15 @@ d δF = 0,   d *δF = 0     (η≥η1, |x|≥R)
 
 結果として、任意の `ρ<R` に対して
 
-```text
-η_ρ := η1 + ((R-ρ)+Δ)/c
-```
+$$
+\eta_\rho:=\eta_1+\frac{(R-\rho)+\Delta}{c}
+$$
 
 以降、中心近傍で
 
-```text
-δF(η,x) = 0   (η≥η_ρ, |x|≤ρ)
-```
+$$
+\delta F(\eta,\mathbf{x})=0\qquad(\eta\ge\eta_\rho,\ |\mathbf{x}|\le\rho)
+$$
 
 が言える（`η→∞` どころか **有限時間で一致**）。
 
@@ -162,9 +171,9 @@ d δF = 0,   d *δF = 0     (η≥η1, |x|≥R)
 
 Hopfion のような構造は厳密にはコンパクトサポートでないことが多く、ルートAの「有限時間でゼロ」は一般には期待できない。その場合でも、`δF` を自由 Maxwell の放射成分と見なせるなら、局所領域に残るエネルギーが時間とともに減る（局所エネルギー減衰）という形で
 
-```text
-E_ρ(η) → 0  (η→∞)
-```
+$$
+E_\rho(\eta)\to 0\qquad(\eta\to\infty)
+$$
 
 が期待できる（束縛モードが `F^(1)_(h+1)` 側に吸収され、`δF` が放射として外へ出る、というモデル設計と整合）。
 
@@ -176,9 +185,9 @@ E_ρ(η) → 0  (η→∞)
 
 `H` をリンク数（整数）として定義している以上、「最終的に `H=h+1` の 1物質ソリトンになる」には近傍での位相的整合が必要：
 
-```text
-H[F^(2)(η,·)]|_{K_ρ} = h+1  （十分大きいηで）
-```
+$$
+H\bigl[F^{(2)}(\eta,\cdot)\bigr]\big|_{K_\rho}=h+1\qquad(\text{十分大きい }\eta\text{で}).
+$$
 
 ここは共鳴（核更新）の定義そのものとして、
 
@@ -207,24 +216,30 @@ H[F^(2)(η,·)]|_{K_ρ} = h+1  （十分大きいηで）
 
 ここで更新条件を「更新直後の Cauchy データが和に一致する」として
 
-```text
-F_+(η*,x) = F_m^(h+1)(η*,x) + F_rad^(1)(η*,x)
-（同様に E,B でも一致）
-```
+$$
+F_+(\eta_*,\mathbf{x})
+=F^{(h+1)}_{\mathrm{m}}(\eta_*,\mathbf{x})+F^{(1)}_{\mathrm{rad}}(\eta_*,\mathbf{x}).
+$$
+
+（同様に $\mathbf{E},\mathbf{B}$ の初期データでも一致）
 
 と置く（制約 `div E=0`, `div B=0` も各項が満たせば和も満たす）。
 
 すると線形性により `F_sum := F_m^(h+1) + F_rad^(1)` は `η>η*` の真空 Maxwell の解であり、`η=η*` の初期データが `F_+` と一致する。Cauchy 一意性から
 
-```text
-F_+(η,x) = F_m^(h+1)(η,x) + F_rad^(1)(η,x)   (η≥η*)
-```
+$$
+F_+(\eta,\mathbf{x})
+=F^{(h+1)}_{\mathrm{m}}(\eta,\mathbf{x})+F^{(1)}_{\mathrm{rad}}(\eta,\mathbf{x})
+\qquad(\eta\ge\eta_*).
+$$
 
 が従う。よって核との差分は
 
-```text
-δF(η,x) := F_+(η,x) - F_m^(h+1)(η,x) = F_rad^(1)(η,x)
-```
+$$
+\delta F(\eta,\mathbf{x})
+:=F_+(\eta,\mathbf{x})-F^{(h+1)}_{\mathrm{m}}(\eta,\mathbf{x})
+=F^{(1)}_{\mathrm{rad}}(\eta,\mathbf{x}).
+$$
 
 となり、**非核成分は純粋に retarded（外向き放射）**である。
 
@@ -256,4 +271,3 @@ F_+(η,x) = F_m^(h+1)(η,x) + F_rad^(1)(η,x)   (η≥η*)
   `https://www.ams.org/journals/notices/201610/rnoti-p1158.pdf`
 - Maxwell の局所エネルギー減衰（例：arXiv 1305.5261）  
   `https://api.semanticscholar.org/arXiv:1305.5261`
-
