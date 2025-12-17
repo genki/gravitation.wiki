@@ -89,7 +89,7 @@ $$
 とし、初期時刻 `η=η0` において「中心から null 的距離」にある（`η=η*` で中心近傍へ到達する）ように配置する：
 
 $$
-|\mathbf{x}_{\mathrm{info}}(\eta_0)|=c(\eta_{*}-\eta_0).
+|\mathbf{x}_{\mathrm{info}}(\eta_0)|=c(\eta_\star-\eta_0).
 $$
 
 2ソリトン場を形式的に
@@ -217,8 +217,8 @@ $$
 ここで更新条件を「更新直後の Cauchy データが和に一致する」として
 
 $$
-F_+(\eta_{*},\mathbf{x})
-=F^{(h+1)}_{\mathrm{m}}(\eta_{*},\mathbf{x})+F^{(1)}_{\mathrm{rad}}(\eta_{*},\mathbf{x}).
+F_+(\eta_\star,\mathbf{x})
+=F^{(h+1)}_{\mathrm{m}}(\eta_\star,\mathbf{x})+F^{(1)}_{\mathrm{rad}}(\eta_\star,\mathbf{x}).
 $$
 
 （同様に $\mathbf{E},\mathbf{B}$ の初期データでも一致）
@@ -230,7 +230,7 @@ $$
 $$
 F_+(\eta,\mathbf{x})
 =F^{(h+1)}_{\mathrm{m}}(\eta,\mathbf{x})+F^{(1)}_{\mathrm{rad}}(\eta,\mathbf{x})
-\qquad(\eta\ge\eta_{*}).
+\qquad(\eta\ge\eta_\star).
 $$
 
 が従う。よって核との差分は
