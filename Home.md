@@ -32,6 +32,7 @@
 - [FDB heavy mode χ 準粒子](FDB-chi) — ULE‑EM 内部の heavy モード（準粒子）解説。ガンマ線や殻内分布の話をまとめています。
 - [Informing Tensor](Informing-Tensor) — ULE-EM 前波が担うスピン2テンソル場 $I_{\mu\nu}$ の定義と GR との対応。
 - [計算場宇宙論（Computing Field）](Computing-Field) — ULE‑EM（情報ソリトン）と advanced Hopfion（物質ソリトン）で「時間=H-index」「質量=ドレッシング」「重力=情報流勾配」をまとめたノート。
+- [計算場理論（Computing Univ）](Computing-Univ) — 縮小共形宇宙・EM Hopfion・情報カーネル・共形揺らぎを「外部視点＝計算法則」として統合した記事。
 - [2ソリトン共鳴（Two Solitons）](2-Solitons) — 縮小宇宙（共形時間）での2ソリトン共鳴と、中心近傍での局所収束（新核+外向き放射）の証明スケッチ。
 - [Information Kernel $K_H$](Information-Kernel) — 共形電磁場を非局所に畳み込み、ヘリシティ密度/流束からトポロジカル情報を読む枠組み。
 - **English versions:** [FDB heavy mode χ (EN)](FDB-chi-EN), [Informing Tensor (EN)](Informing-Tensor-EN)
